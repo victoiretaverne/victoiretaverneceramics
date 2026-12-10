@@ -37,6 +37,14 @@
   "bol-v-a-pois": [
    "photos/bol-v-a-pois-1.jpg"
   ],
+  "la-main-vide-poche": [
+   "photos/la-main-vide-poche-1.jpg"
+  ],
+  "la-main-porte-encens": [
+   "photos/la-main-porte-encens-1.jpg",
+   "photos/la-main-porte-encens-2.jpg",
+   "photos/la-main-porte-encens-3.jpg"
+  ],
   "assiette-creuse-picasso": [
    "photos/assiette-creuse-picasso-1.jpg"
   ],
@@ -63,6 +71,10 @@
    "photos/assiette-en-terre-melee-4.jpg",
    "photos/assiette-en-terre-melee-5.jpg"
   ],
+  "assiette-a-carreaux": [
+   "photos/assiette-a-carreaux-1.jpg",
+   "photos/assiette-a-carreaux-2.jpg"
+  ],
   "assiette-unie": [
    "photos/assiette-unie-1.jpg",
    "photos/assiette-unie-2.jpg"
@@ -71,27 +83,30 @@
    "photos/oreille-1.jpg",
    "photos/oreille-2.jpg"
   ],
-  "stock-saliere-tripode-a-pois-cuillere-blanc-a-pois": [
-   "photos/stock-saliere-tripode-a-pois-cuillere-blanc-a-pois-1.jpg"
+  "stock-saliere-tripode-a-pois-cuillere-marron-a-pois": [
+   "photos/stock-saliere-tripode-a-pois-cuillere-marron-a-pois-1.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-marron-a-pois-2.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-marron-a-pois-3.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-marron-a-pois-4.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-marron-a-pois-5.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-marron-a-pois-6.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-marron-a-pois-7.jpg"
+  ],
+  "stock-la-main-porte-encens-bleu-gris": [
+   "photos/stock-la-main-porte-encens-bleu-gris-1.jpg"
   ],
   "stock-assiette-unie-20-terre-brune": [
    "photos/stock-assiette-unie-20-terre-brune-1.jpg",
    "photos/stock-assiette-unie-20-terre-brune-2.jpg"
   ],
   "stock-porte-savon-rond-baby-pink": [
-   "photos/stock-porte-savon-rond-baby-pink-1.jpg"
+   "photos/stock-porte-savon-rond-baby-pink-1.jpg",
+   "photos/stock-porte-savon-rond-baby-pink-2.jpg"
   ],
-  "stock-porte-savon-ovale-a-carreaux-carreaux-bleus": [
-   "photos/stock-porte-savon-ovale-a-carreaux-carreaux-bleus-1.jpg"
-  ],
-  "stock-coquetier-saliere-bleu-gris": [
-   "photos/stock-coquetier-saliere-bleu-gris-1.jpg"
-  ],
-  "stock-porte-savon-rond-orage": [
-   "photos/stock-porte-savon-rond-orage-1.jpg"
-  ],
-  "stock-porte-savon-rond-magma": [
-   "photos/stock-porte-savon-rond-magma-1.jpg"
+  "stock-la-main-porte-encens-baby-blue": [
+   "photos/stock-la-main-porte-encens-baby-blue-1.jpg",
+   "photos/stock-la-main-porte-encens-baby-blue-2.jpg",
+   "photos/stock-la-main-porte-encens-baby-blue-3.jpg"
   ],
   "stock-porte-savon-ovale-marron-mouchete": [
    "photos/stock-porte-savon-ovale-marron-mouchete-1.jpg"
@@ -99,20 +114,46 @@
   "stock-assiette-motifs-graphiques-12-gres-blanc-terre-noire-engobe-blanc": [
    "photos/stock-assiette-motifs-graphiques-12-gres-blanc-terre-noire-engobe-blanc-1.jpg"
   ],
-  "stock-porte-savon-rond-cuivre": [
-   "photos/stock-porte-savon-rond-cuivre-1.jpg"
+  "stock-coupelle-tripode-a-carreaux-10-terre-marron-a-carreaux": [
+   "photos/stock-coupelle-tripode-a-carreaux-10-terre-marron-a-carreaux-1.jpg",
+   "photos/stock-coupelle-tripode-a-carreaux-10-terre-marron-a-carreaux-2.jpg"
+  ],
+  "stock-assiette-a-pois-24-marron-a-pois": [
+   "photos/stock-assiette-a-pois-24-marron-a-pois-1.jpg",
+   "photos/stock-assiette-a-pois-24-marron-a-pois-2.jpg"
+  ],
+  "stock-vase-kenzan-petit-terre-marron": [
+   "photos/stock-vase-kenzan-petit-terre-marron-1.jpg",
+   "photos/stock-vase-kenzan-petit-terre-marron-2.jpg",
+   "photos/stock-vase-kenzan-petit-terre-marron-3.jpg",
+   "photos/stock-vase-kenzan-petit-terre-marron-4.jpg"
   ],
   "stock-coupelle-tripode-a-carreaux-10-carreaux-bleus": [
-   "photos/stock-coupelle-tripode-a-carreaux-10-carreaux-bleus-1.jpg"
+   "photos/stock-coupelle-tripode-a-carreaux-10-carreaux-bleus-1.jpg",
+   "photos/stock-coupelle-tripode-a-carreaux-10-carreaux-bleus-2.jpg"
   ],
-  "stock-porte-savon-ovale-motifs-graphiques-gres-blanc-terre-ocre-engobe-noir": [
-   "photos/stock-porte-savon-ovale-motifs-graphiques-gres-blanc-terre-ocre-engobe-noir-1.jpg"
+  "stock-la-main-vide-poche-terre-ocre": [
+   "photos/stock-la-main-vide-poche-terre-ocre-1.jpg"
   ],
   "stock-plat-motifs-graphiques-gres-rose-brun": [
-   "photos/stock-plat-motifs-graphiques-gres-rose-brun-1.jpg"
+   "photos/stock-plat-motifs-graphiques-gres-rose-brun-1.jpg",
+   "photos/stock-plat-motifs-graphiques-gres-rose-brun-2.jpg"
+  ],
+  "stock-saliere-tripode-a-carreaux-cuillere-terre-marron-a-carreaux": [
+   "photos/stock-saliere-tripode-a-carreaux-cuillere-terre-marron-a-carreaux-1.jpg",
+   "photos/stock-saliere-tripode-a-carreaux-cuillere-terre-marron-a-carreaux-2.jpg",
+   "photos/stock-saliere-tripode-a-carreaux-cuillere-terre-marron-a-carreaux-3.jpg"
   ],
   "stock-porte-savon-ovale-motifs-graphiques-gres-jaune-brun": [
    "photos/stock-porte-savon-ovale-motifs-graphiques-gres-jaune-brun-1.jpg"
+  ],
+  "stock-assiette-24-brun-a-pois": [
+   "photos/stock-assiette-24-brun-a-pois-1.jpg",
+   "photos/stock-assiette-24-brun-a-pois-2.jpg"
+  ],
+  "stock-assiette-a-pois-20-brun-a-pois": [
+   "photos/stock-assiette-a-pois-20-brun-a-pois-1.jpg",
+   "photos/stock-assiette-a-pois-20-brun-a-pois-2.jpg"
   ],
   "stock-assiette-a-pois-12-blanc-a-pois": [
    "photos/stock-assiette-a-pois-12-blanc-a-pois-1.jpg"
@@ -120,21 +161,38 @@
   "stock-porte-savon-ovale-cuivre": [
    "photos/stock-porte-savon-ovale-cuivre-1.jpg"
   ],
+  "stock-assiette-a-pois-24-blanc-a-pois": [
+   "photos/stock-assiette-a-pois-24-blanc-a-pois-1.jpg",
+   "photos/stock-assiette-a-pois-24-blanc-a-pois-2.jpg"
+  ],
   "stock-coupelle-tripode-a-pois-10-marron-a-pois": [
    "photos/stock-coupelle-tripode-a-pois-10-marron-a-pois-1.jpg"
+  ],
+  "stock-assiette-a-carreaux-20-carreaux-bleus": [
+   "photos/stock-assiette-a-carreaux-20-carreaux-bleus-1.jpg",
+   "photos/stock-assiette-a-carreaux-20-carreaux-bleus-2.jpg"
   ],
   "stock-assiette-a-pois-20-noir-a-pois": [
    "photos/stock-assiette-a-pois-20-noir-a-pois-1.jpg",
    "photos/stock-assiette-a-pois-20-noir-a-pois-2.jpg"
   ],
   "stock-saliere-tripode-a-pois-cuillere-ocre-a-pois": [
-   "photos/stock-saliere-tripode-a-pois-cuillere-ocre-a-pois-1.jpg"
-  ],
-  "stock-porte-savon-ovale-motifs-graphiques-gres-blanc-terre-noire-bleu": [
-   "photos/stock-porte-savon-ovale-motifs-graphiques-gres-blanc-terre-noire-bleu-1.jpg"
+   "photos/stock-saliere-tripode-a-pois-cuillere-ocre-a-pois-1.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-ocre-a-pois-2.jpg"
   ],
   "stock-saliere-tripode-a-pois-cuillere-noir-a-pois": [
-   "photos/stock-saliere-tripode-a-pois-cuillere-noir-a-pois-1.jpg"
+   "photos/stock-saliere-tripode-a-pois-cuillere-noir-a-pois-1.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-noir-a-pois-2.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-noir-a-pois-3.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-noir-a-pois-4.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-noir-a-pois-5.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-noir-a-pois-6.jpg",
+   "photos/stock-saliere-tripode-a-pois-cuillere-noir-a-pois-7.jpg"
+  ],
+  "stock-la-main-porte-encens-terre-ocre": [
+   "photos/stock-la-main-porte-encens-terre-ocre-1.jpg",
+   "photos/stock-la-main-porte-encens-terre-ocre-2.jpg",
+   "photos/stock-la-main-porte-encens-terre-ocre-3.jpg"
   ],
   "stock-assiette-a-pois-20-ocre-a-pois": [
    "photos/stock-assiette-a-pois-20-ocre-a-pois-1.jpg"
@@ -142,11 +200,12 @@
   "stock-assiette-motifs-graphiques-20-gres-blanc-terre-noire-engobe-blanc": [
    "photos/stock-assiette-motifs-graphiques-20-gres-blanc-terre-noire-engobe-blanc-1.jpg"
   ],
+  "stock-la-main-porte-encens-terre-noire": [
+   "photos/stock-la-main-porte-encens-terre-noire-1.jpg",
+   "photos/stock-la-main-porte-encens-terre-noire-2.jpg"
+  ],
   "stock-assiette-cocteau-12-terre-marron": [
    "photos/stock-assiette-cocteau-12-terre-marron-1.jpg"
-  ],
-  "stock-coquetier-saliere-en-terre-melee-ocre": [
-   "photos/stock-coquetier-saliere-en-terre-melee-ocre-1.jpg"
   ],
   "stock-plat-a-carreaux-carreaux-bleus": [
    "photos/stock-plat-a-carreaux-carreaux-bleus-1.jpg"
@@ -161,6 +220,13 @@
    "photos/coupelle-tripode-2.jpg",
    "photos/coupelle-tripode-3.jpg"
   ],
+  "egouttoir": [
+   "photos/egouttoir-1.jpg",
+   "photos/egouttoir-2.jpg",
+   "photos/egouttoir-3.jpg",
+   "photos/egouttoir-4.jpg",
+   "photos/egouttoir-5.jpg"
+  ],
   "coupelle-tripode-a-pois": [
    "photos/coupelle-tripode-a-pois-1.jpg",
    "photos/coupelle-tripode-a-pois-2.jpg",
@@ -172,7 +238,8 @@
   ],
   "saliere-tripode-a-carreaux-cuillere": [
    "photos/saliere-tripode-a-carreaux-cuillere-1.jpg",
-   "photos/saliere-tripode-a-carreaux-cuillere-2.jpg"
+   "photos/saliere-tripode-a-carreaux-cuillere-2.jpg",
+   "photos/saliere-tripode-a-carreaux-cuillere-3.jpg"
   ],
   "etoiles-de-noel": [
    "photos/etoiles-de-noel-1.jpg",
@@ -187,7 +254,8 @@
    "photos/saliere-tripode-a-pois-cuillere-3.jpg",
    "photos/saliere-tripode-a-pois-cuillere-4.jpg",
    "photos/saliere-tripode-a-pois-cuillere-5.jpg",
-   "photos/saliere-tripode-a-pois-cuillere-6.jpg"
+   "photos/saliere-tripode-a-pois-cuillere-6.jpg",
+   "photos/saliere-tripode-a-pois-cuillere-7.jpg"
   ],
   "porte-savon-oval-a-carreaux": [
    "photos/porte-savon-oval-a-carreaux-1.jpg",
@@ -289,52 +357,13 @@
   ],
   "tasse-espresso": [
    "photos/tasse-espresso-1.jpg"
-  ],
-  "egouttoir": [
-   "photos/egouttoir-1.jpg",
-   "photos/egouttoir-2.jpg",
-   "photos/egouttoir-3.jpg",
-   "photos/egouttoir-4.jpg",
-   "photos/egouttoir-5.jpg",
-   "photos/egouttoir-6.jpg"
-  ],
-  "assiette-a-carreaux": [
-   "photos/assiette-a-carreaux-1.jpg",
-   "photos/assiette-a-carreaux-2.jpg"
-  ],
-  "stock-assiette-a-carreaux-20-carreaux-bleus": [
-   "photos/stock-assiette-a-carreaux-20-carreaux-bleus-1.jpg",
-   "photos/stock-assiette-a-carreaux-20-carreaux-bleus-2.jpg"
-  ],
-  "stock-vase-ophelie-medium-blanc-mat": [
-   "photos/stock-vase-ophelie-medium-blanc-mat-1.jpg",
-   "photos/stock-vase-ophelie-medium-blanc-mat-2.jpg"
-  ],
-  "la-main-porte-encens": [
-   "photos/porte-encens-1.jpg",
-   "photos/porte-encens-2.jpg",
-   "photos/porte-encens-3.jpg"
-  ],
-  "stock-la-main-porte-encens-marron": [
-   "photos/stock-porte-encens-marron-1.jpg",
-   "photos/stock-porte-encens-marron-2.jpg"
-  ],
-  "stock-la-main-porte-encens-bleu-gris": [
-   "photos/stock-porte-encens-bleu-gris-1.jpg"
-  ],
-  "stock-la-main-porte-encens-terre-ocre": [
-   "photos/stock-porte-encens-terre-ocre-1.jpg"
-  ],
-  "stock-la-main-porte-encens-terre-noire": [
-   "photos/stock-porte-encens-terre-noire-1.jpg"
   ]
  },
  "collections": {
   "pois": [
    "photos/coll-pois-1.jpg",
    "photos/coll-pois-2.jpg",
-   "photos/coll-pois-3.jpg",
-   "photos/coll-pois-4.jpg"
+   "photos/coll-pois-3.jpg"
   ],
   "terre-melees": [
    "photos/coll-terre-melees-1.jpg",
@@ -361,7 +390,6 @@
   ]
  },
  "cover": "bandeau.jpg",
- "icone": "logo VTC_fond photo.jpg",
  "tons": {
   "coquetier-saliere-en-terres-melees": 32,
   "porte-oeufs": 119,
@@ -373,46 +401,55 @@
   "gamelle-a-pois": 46,
   "bol-petit-dejeuner": 1,
   "bol-v-a-pois": 92,
+  "la-main-vide-poche": 100,
+  "la-main-porte-encens": 100,
   "assiette-creuse-picasso": 57,
   "assiette-cocteau": 149,
   "assiettes-a-dessert-petales": 48,
   "assiette-a-pois": -16,
   "assiette-motifs-graphiques": 67,
   "assiette-en-terre-melee": 147,
+  "assiette-a-carreaux": 101,
   "assiette-unie": 28,
   "oreille": 115,
-  "stock-saliere-tripode-a-pois-cuillere-blanc-a-pois": 46,
+  "stock-saliere-tripode-a-pois-cuillere-marron-a-pois": 46,
+  "stock-la-main-porte-encens-bleu-gris": 149,
   "stock-assiette-unie-20-terre-brune": 28,
-  "stock-porte-savon-rond-baby-pink": 163,
-  "stock-porte-savon-ovale-a-carreaux-carreaux-bleus": 136,
-  "stock-coquetier-saliere-bleu-gris": 207,
-  "stock-porte-savon-rond-orage": 145,
-  "stock-porte-savon-rond-magma": 156,
+  "stock-porte-savon-rond-baby-pink": 83,
+  "stock-la-main-porte-encens-baby-blue": 100,
   "stock-porte-savon-ovale-marron-mouchete": 114,
   "stock-assiette-motifs-graphiques-12-gres-blanc-terre-noire-engobe-blanc": 81,
-  "stock-porte-savon-rond-cuivre": 164,
+  "stock-coupelle-tripode-a-carreaux-10-terre-marron-a-carreaux": 41,
+  "stock-assiette-a-pois-24-marron-a-pois": -16,
+  "stock-vase-kenzan-petit-terre-marron": 182,
   "stock-coupelle-tripode-a-carreaux-10-carreaux-bleus": 42,
-  "stock-porte-savon-ovale-motifs-graphiques-gres-blanc-terre-ocre-engobe-noir": 120,
-  "stock-plat-motifs-graphiques-gres-rose-brun": 217,
+  "stock-la-main-vide-poche-terre-ocre": 100,
+  "stock-plat-motifs-graphiques-gres-rose-brun": 96,
+  "stock-saliere-tripode-a-carreaux-cuillere-terre-marron-a-carreaux": 52,
   "stock-porte-savon-ovale-motifs-graphiques-gres-jaune-brun": 106,
+  "stock-assiette-24-brun-a-pois": -16,
+  "stock-assiette-a-pois-20-brun-a-pois": -16,
   "stock-assiette-a-pois-12-blanc-a-pois": 55,
   "stock-porte-savon-ovale-cuivre": 162,
+  "stock-assiette-a-pois-24-blanc-a-pois": -16,
   "stock-coupelle-tripode-a-pois-10-marron-a-pois": 56,
+  "stock-assiette-a-carreaux-20-carreaux-bleus": 101,
   "stock-assiette-a-pois-20-noir-a-pois": 71,
   "stock-saliere-tripode-a-pois-cuillere-ocre-a-pois": 5,
-  "stock-porte-savon-ovale-motifs-graphiques-gres-blanc-terre-noire-bleu": 111,
-  "stock-saliere-tripode-a-pois-cuillere-noir-a-pois": 130,
+  "stock-saliere-tripode-a-pois-cuillere-noir-a-pois": 46,
+  "stock-la-main-porte-encens-terre-ocre": 100,
   "stock-assiette-a-pois-20-ocre-a-pois": 67,
   "stock-assiette-motifs-graphiques-20-gres-blanc-terre-noire-engobe-blanc": 67,
+  "stock-la-main-porte-encens-terre-noire": 104,
   "stock-assiette-cocteau-12-terre-marron": 149,
-  "stock-coquetier-saliere-en-terre-melee-ocre": 207,
   "stock-plat-a-carreaux-carreaux-bleus": 80,
   "rond-de-serviette": 39,
   "coupelle-tripode": 56,
+  "egouttoir": 76,
   "coupelle-tripode-a-pois": 56,
   "coupelle-tripode-a-carreaux": 41,
   "saliere-tripode-a-carreaux-cuillere": 52,
-  "etoiles-de-noel": 120,
+  "etoiles-de-noel": 127,
   "saliere": 56,
   "saliere-tripode-a-pois-cuillere": 46,
   "porte-savon-oval-a-carreaux": 136,
@@ -437,11 +474,7 @@
   "tasse-n3": 97,
   "tasse-n1": 115,
   "tasse-n2": 162,
-  "tasse-espresso": 131,
-  "la-main-porte-encens": 100,
-  "stock-la-main-porte-encens-marron": 89,
-  "stock-la-main-porte-encens-bleu-gris": 149,
-  "stock-la-main-porte-encens-terre-ocre": 176,
-  "stock-la-main-porte-encens-terre-noire": 104
- }
+  "tasse-espresso": 131
+ },
+ "icone": "logo VTC_fond photo.jpg"
 }
