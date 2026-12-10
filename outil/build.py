@@ -270,7 +270,7 @@ def construire():
                 d.pop("nouveau", None)
             pieces.append(d)
             id_piece[pid] = d
-        # ---------- Pièces en stock (base Commandes : « Sur le site » coché, sans cliente, fabrication « Prête ») ----------
+        # ---------- Pièces en stock (base Commandes : « Sur le site » coché, sans cliente, fabrication « En stock ») ----------
         # Les lignes identiques (même pièce, même couleur, même prix) sont regroupées avec leur quantité.
         mere_de = {p_id: d["id"] for p_id, d in id_piece.items()}
         stock = {}
@@ -279,7 +279,7 @@ def construire():
         except Exception as e:
             print("Stock ignoré :", e); lignes_cmd = []
         for c in lignes_cmd:
-            if not prop(c, "Sur le site") or (prop(c, "Cliente") or "").strip() or prop(c, "Fabrication") != "Prête":
+            if not prop(c, "Sur le site") or (prop(c, "Cliente") or "").strip() or prop(c, "Fabrication") != "En stock":
                 continue
             produit = prop(c, "Produit") or ""
             if not produit:
