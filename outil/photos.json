@@ -67,18 +67,9 @@
    "photos/assiette-unie-1.jpg",
    "photos/assiette-unie-2.jpg"
   ],
-  "porte-encens": [
-   "photos/porte-encens-1.jpg",
-   "photos/porte-encens-2.jpg",
-   "photos/porte-encens-3.jpg"
-  ],
   "oreille": [
    "photos/oreille-1.jpg",
    "photos/oreille-2.jpg"
-  ],
-  "stock-porte-encens-marron": [
-   "photos/stock-porte-encens-marron-1.jpg",
-   "photos/stock-porte-encens-marron-2.jpg"
   ],
   "stock-saliere-tripode-a-pois-cuillere-blanc-a-pois": [
    "photos/stock-saliere-tripode-a-pois-cuillere-blanc-a-pois-1.jpg"
@@ -107,12 +98,6 @@
   ],
   "stock-assiette-motifs-graphiques-12-gres-blanc-terre-noire-engobe-blanc": [
    "photos/stock-assiette-motifs-graphiques-12-gres-blanc-terre-noire-engobe-blanc-1.jpg"
-  ],
-  "stock-porte-encens-bleu-gris": [
-   "photos/stock-porte-encens-bleu-gris-1.jpg"
-  ],
-  "stock-porte-encens-terre-ocre": [
-   "photos/stock-porte-encens-terre-ocre-1.jpg"
   ],
   "stock-porte-savon-rond-cuivre": [
    "photos/stock-porte-savon-rond-cuivre-1.jpg"
@@ -156,9 +141,6 @@
   ],
   "stock-assiette-motifs-graphiques-20-gres-blanc-terre-noire-engobe-blanc": [
    "photos/stock-assiette-motifs-graphiques-20-gres-blanc-terre-noire-engobe-blanc-1.jpg"
-  ],
-  "stock-porte-encens-terre-noire": [
-   "photos/stock-porte-encens-terre-noire-1.jpg"
   ],
   "stock-assiette-cocteau-12-terre-marron": [
    "photos/stock-assiette-cocteau-12-terre-marron-1.jpg"
@@ -327,6 +309,24 @@
   "stock-vase-ophelie-medium-blanc-mat": [
    "photos/stock-vase-ophelie-medium-blanc-mat-1.jpg",
    "photos/stock-vase-ophelie-medium-blanc-mat-2.jpg"
+  ],
+  "la-main-porte-encens": [
+   "photos/porte-encens-1.jpg",
+   "photos/porte-encens-2.jpg",
+   "photos/porte-encens-3.jpg"
+  ],
+  "stock-la-main-porte-encens-marron": [
+   "photos/stock-porte-encens-marron-1.jpg",
+   "photos/stock-porte-encens-marron-2.jpg"
+  ],
+  "stock-la-main-porte-encens-bleu-gris": [
+   "photos/stock-porte-encens-bleu-gris-1.jpg"
+  ],
+  "stock-la-main-porte-encens-terre-ocre": [
+   "photos/stock-porte-encens-terre-ocre-1.jpg"
+  ],
+  "stock-la-main-porte-encens-terre-noire": [
+   "photos/stock-porte-encens-terre-noire-1.jpg"
   ]
  },
  "collections": {
@@ -380,9 +380,7 @@
   "assiette-motifs-graphiques": 67,
   "assiette-en-terre-melee": 147,
   "assiette-unie": 28,
-  "porte-encens": 100,
   "oreille": 115,
-  "stock-porte-encens-marron": 89,
   "stock-saliere-tripode-a-pois-cuillere-blanc-a-pois": 46,
   "stock-assiette-unie-20-terre-brune": 28,
   "stock-porte-savon-rond-baby-pink": 163,
@@ -392,8 +390,6 @@
   "stock-porte-savon-rond-magma": 156,
   "stock-porte-savon-ovale-marron-mouchete": 114,
   "stock-assiette-motifs-graphiques-12-gres-blanc-terre-noire-engobe-blanc": 81,
-  "stock-porte-encens-bleu-gris": 149,
-  "stock-porte-encens-terre-ocre": 176,
   "stock-porte-savon-rond-cuivre": 164,
   "stock-coupelle-tripode-a-carreaux-10-carreaux-bleus": 42,
   "stock-porte-savon-ovale-motifs-graphiques-gres-blanc-terre-ocre-engobe-noir": 120,
@@ -408,7 +404,6 @@
   "stock-saliere-tripode-a-pois-cuillere-noir-a-pois": 130,
   "stock-assiette-a-pois-20-ocre-a-pois": 67,
   "stock-assiette-motifs-graphiques-20-gres-blanc-terre-noire-engobe-blanc": 67,
-  "stock-porte-encens-terre-noire": 104,
   "stock-assiette-cocteau-12-terre-marron": 149,
   "stock-coquetier-saliere-en-terre-melee-ocre": 207,
   "stock-plat-a-carreaux-carreaux-bleus": 80,
@@ -442,6 +437,11 @@
   "tasse-n3": 97,
   "tasse-n1": 115,
   "tasse-n2": 162,
-  "tasse-espresso": 131
+  "tasse-espresso": 131,
+  "la-main-porte-encens": 100,
+  "stock-la-main-porte-encens-marron": 89,
+  "stock-la-main-porte-encens-bleu-gris": 149,
+  "stock-la-main-porte-encens-terre-ocre": 176,
+  "stock-la-main-porte-encens-terre-noire": 104
  }
 }
